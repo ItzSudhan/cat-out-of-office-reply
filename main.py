@@ -2,8 +2,9 @@
 import os
 
 LINE = (
-    "Out of office: my human is in Lisbon until the 12th. "
-    "My full reply to her vacation is on her pillow. It has a tail."
+    "Out of office until my human's back. "
+    "Jen, if this is you with more beach photos: "
+    "you flew to Portugal to lie in a giant litter box. We have one at home."
 )
 
 
